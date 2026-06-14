@@ -6,4 +6,4 @@ python-dotenv==1.0.1
 pydantic[email]==2.13.3
 pydantic-settings==2.6.1
 httpx==0.28.1
-slowapi==0.1.9
+slowapi==0.1.10
